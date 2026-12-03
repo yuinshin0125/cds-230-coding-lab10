@@ -4,3 +4,4 @@ CDS 230 coding
 Yuin Shin, 
 
 Deep Learning (Neural Networks)
+1. https://www.kaggle.com/datasets/sootersaalu/amazon-top-50-bestselling-books-2009-2019?resource=download
