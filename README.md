@@ -1,5 +1,5 @@
 # cds-230-coding-lab10
-CDS 230 coding 
+CDS 230 coding for deep learning(neural networks)
 
 Yuin Shin, 
 
